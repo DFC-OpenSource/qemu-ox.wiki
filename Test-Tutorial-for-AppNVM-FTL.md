@@ -10,7 +10,7 @@ It will create a 4GB file to persist your OX SSD under the folder you run it (be
 
 - In the syslog, check if you got:
 
- 
+ ```
 [nvme: CC: 0]
 [nvme: AQA: ff00ff]
 [nvme: ASQ: 7f768000]
@@ -22,7 +22,7 @@ It will create a 4GB file to persist your OX SSD under the folder you run it (be
 [nvme: init SQ qid: 0
 [nvme: init CQ qid: 1 irq_vector: 0
 [nvme: init SQ qid: 1
-
+```
  
 If not, restart QEMU, something went wrong.
 
